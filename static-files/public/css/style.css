@@ -1,0 +1,9 @@
+.element {
+  background-color: hsl(random(0, 360), 70%, 50%);
+}
+
+.star {
+  top: random(0%, 100%);
+  left: random(0%, 100%);
+  width: random(2px, 6px);
+}
